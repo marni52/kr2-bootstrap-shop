@@ -4,10 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Беспроводные наушники — Bootstrap Shop</title>
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-    rel="stylesheet"
-  >
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
   <link rel="stylesheet" href="css/custom.css">
 </head>
 <body>
@@ -24,6 +21,7 @@
           <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
           <li class="nav-item"><a class="nav-link active" aria-current="page" href="product.html">Товар</a></li>
           <li class="nav-item"><a class="nav-link" href="order.html">Заявка</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
               Дополнительно
@@ -73,17 +71,45 @@
     </div>
 
     <section class="mt-5">
-      <h2 class="h4 mb-3">Характеристики</h2>
-      <div class="table-responsive">
-        <table class="table table-striped table-bordered align-middle">
-          <tbody>
-            <tr><th scope="row">Категория</th><td>Наушники</td></tr>
-            <tr><th scope="row">Подключение</th><td>Bluetooth 5.3, кабель 3,5 мм</td></tr>
-            <tr><th scope="row">Время работы</th><td>до 30 часов</td></tr>
-            <tr><th scope="row">Цена</th><td>4 990 руб.</td></tr>
-            <tr><th scope="row">Наличие</th><td>В наличии</td></tr>
-          </tbody>
-        </table>
+      <ul class="nav nav-tabs" id="productTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="specs-tab" data-bs-toggle="tab" data-bs-target="#specs" type="button"
+            role="tab" aria-controls="specs" aria-selected="true">Характеристики</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="kit-tab" data-bs-toggle="tab" data-bs-target="#kit" type="button"
+            role="tab" aria-controls="kit" aria-selected="false">Комплектация</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="delivery-tab" data-bs-toggle="tab" data-bs-target="#delivery" type="button"
+            role="tab" aria-controls="delivery" aria-selected="false">Доставка</button>
+        </li>
+      </ul>
+      <div class="tab-content border border-top-0 rounded-bottom p-3 bg-white">
+        <div class="tab-pane fade show active" id="specs" role="tabpanel" aria-labelledby="specs-tab">
+          <div class="table-responsive">
+            <table class="table table-striped table-bordered align-middle">
+              <tbody>
+                <tr><th scope="row">Категория</th><td>Наушники</td></tr>
+                <tr><th scope="row">Подключение</th><td>Bluetooth 5.3, кабель 3,5 мм</td></tr>
+                <tr><th scope="row">Время работы</th><td>до 30 часов</td></tr>
+                <tr><th scope="row">Цена</th><td>4 990 руб.</td></tr>
+                <tr><th scope="row">Наличие</th><td>В наличии</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="tab-pane fade" id="kit" role="tabpanel" aria-labelledby="kit-tab">
+          <ul class="mb-0">
+            <li>наушники;</li>
+            <li>кабель USB Type-C;</li>
+            <li>кабель 3,5 мм;</li>
+            <li>чехол.</li>
+          </ul>
+        </div>
+        <div class="tab-pane fade" id="delivery" role="tabpanel" aria-labelledby="delivery-tab">
+          <p class="mb-0">Курьером по Москве за 1–2 дня или самовывоз из пункта выдачи.</p>
+        </div>
       </div>
     </section>
 
@@ -135,12 +161,13 @@
         </div>
         <div class="col-12 col-md-6 text-md-end">
           <a class="text-white text-decoration-none me-3" href="catalog.html">Каталог</a>
-          <a class="text-white text-decoration-none" href="order.html">Заявка</a>
+          <a class="text-white text-decoration-none me-3" href="order.html">Заявка</a>
+          <a class="text-white text-decoration-none" href="contacts.html">Контакты</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

@@ -4,10 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Каталог — Bootstrap Shop</title>
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-    rel="stylesheet"
-  >
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
   <link rel="stylesheet" href="css/custom.css">
 </head>
 <body class="bg-light">
@@ -24,6 +21,7 @@
           <li class="nav-item"><a class="nav-link active" aria-current="page" href="catalog.html">Каталог</a></li>
           <li class="nav-item"><a class="nav-link" href="product.html">Товар</a></li>
           <li class="nav-item"><a class="nav-link" href="order.html">Заявка</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
               Дополнительно
@@ -157,6 +155,16 @@
           </div>
         </div>
     </div>
+
+    <nav class="mt-5" aria-label="Страницы каталога">
+      <ul class="pagination justify-content-center">
+        <li class="page-item disabled"><span class="page-link">Назад</span></li>
+        <li class="page-item active" aria-current="page"><span class="page-link">1</span></li>
+        <li class="page-item"><a class="page-link" href="#">2</a></li>
+        <li class="page-item"><a class="page-link" href="#">3</a></li>
+        <li class="page-item"><a class="page-link" href="#">Вперёд</a></li>
+      </ul>
+    </nav>
   </main>
 
   <div class="modal fade" id="orderModal" tabindex="-1" aria-labelledby="orderModalLabel" aria-hidden="true">
@@ -171,14 +179,14 @@
           <form>
             <div class="mb-3">
               <label for="modal-name" class="form-label">Имя</label>
-              <input id="modal-name" type="text" class="form-control" required>
+              <input id="modal-name" name="name" type="text" class="form-control" required>
             </div>
             <div class="mb-3">
               <label for="modal-phone" class="form-label">Телефон</label>
-              <input id="modal-phone" type="tel" class="form-control" required>
+              <input id="modal-phone" name="phone" type="tel" class="form-control" required>
             </div>
             <div class="form-check mb-3">
-              <input id="modal-agree" class="form-check-input" type="checkbox" required>
+              <input id="modal-agree" name="agree" class="form-check-input" type="checkbox" required>
               <label class="form-check-label" for="modal-agree">Согласен на обработку данных</label>
             </div>
           </form>
@@ -199,12 +207,13 @@
         </div>
         <div class="col-12 col-md-6 text-md-end">
           <a class="text-white text-decoration-none me-3" href="catalog.html">Каталог</a>
-          <a class="text-white text-decoration-none" href="order.html">Заявка</a>
+          <a class="text-white text-decoration-none me-3" href="order.html">Заявка</a>
+          <a class="text-white text-decoration-none" href="contacts.html">Контакты</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
